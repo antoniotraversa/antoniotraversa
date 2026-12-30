@@ -3,9 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>antoniotraversa.it</title>
+    <title>Antonio Traversa</title>
     <script>
-      sessionStorage.setItem('redirect', window.location.href);
+      try {
+        sessionStorage.setItem('redirect', window.location.href);
+      } catch (_) {}
       window.location.replace('/');
     </script>
   </head>
